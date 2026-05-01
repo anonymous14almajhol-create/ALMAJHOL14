@@ -1,0 +1,20 @@
+# ⚠️ ملاحظة مهمة
+
+الملفات الأصلية للبوت (bot.py, api_client.py, storage.py, countries.py) 
+هي ملفات مشفرة من شركة iNS Panel.
+
+يجب عليك نسخ هذه الملفات من المجلد الأصلي إلى هذا المجلد قبل الاستضافة.
+
+الملفات المطلوبة من المجلد الأصلي:
+- bot.py
+- api_client.py  
+- storage.py
+- countries.py
+- .env.example (اختياري)
+- README.md (اختياري)
+- USER_GUIDE.md (اختياري)
+
+# ⚠️ ملاحظة حول API URL:
+# الرابط الصحيح هو: http://203.161.58.20/api/functions/agent-api
+# (بدون port 3001)
+# لأن port 3001 قد يكون محظوراً في شبكتك

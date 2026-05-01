@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: almajhol14-telegram-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        value: 8745243824:AAGJg0xvLgdd4uGLTst7AodiIz9y7OQcw6I
+      - key: ADMIN_TELEGRAM_IDS
+        value: 7548275418
+      - key: BOT_BRAND
+        value: ALMAJHOL14
+      - key: API_BASE_URL
+        value: http://203.161.58.20/api/functions/agent-api
+      - key: AGENT_API_KEY
+        value: sk_2f23687fea00dd9ccfe35e4fe6ac74cd783c73847fe0261ad70a9c96f3078668
+      - key: POLL_INTERVAL_SECONDS
+        value: 5
+      - key: NUMBER_HOLD_SECONDS
+        value: 600
+    disk:
+      name: bot-data
+      mountPath: /app/data
+      sizeGB: 1
